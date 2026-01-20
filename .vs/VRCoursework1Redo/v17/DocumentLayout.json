@@ -1,0 +1,234 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Academics\\VRCoursework1Redo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|c:\\users\\academics\\vrcoursework1redo\\assets\\modularfirstpersoncontroller\\demoscene\\keycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\keycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\equipremote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\equipremote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\loftdoorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\loftdoorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\daytimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\daytimecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\firstpersoncontroller\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\firstpersoncontroller\\firstpersoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\remotebuttoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\remotebuttoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\cushion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\cushion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\door control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\door control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\remotebuttonraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\remotebuttonraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\lightswitchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\lightswitchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\lightswitchraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\lightswitchraycast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|C:\\Users\\Academics\\VRCoursework1Redo\\assets\\modularfirstpersoncontroller\\demoscene\\playswitchanim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E96E9566-6CD4-0005-B3C5-30D54D82DAB3}|Assembly-CSharp.csproj|solutionrelative:assets\\modularfirstpersoncontroller\\demoscene\\playswitchanim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LightSwitchController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:13:58.218Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LightSwitchRaycast.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchRaycast.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchRaycast.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchRaycast.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\LightSwitchRaycast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T18:13:58.581Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cushion.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Cushion.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\Cushion.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Cushion.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\Cushion.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAADwv2YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T21:18:30.896Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DayTimeController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\DayTimeController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\DayTimeController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\DayTimeController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\DayTimeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T02:42:27.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KeyController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\KeyController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\KeyController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\KeyController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\KeyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T00:20:39.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoftDoorController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LoftDoorController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\LoftDoorController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\LoftDoorController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\LoftDoorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T22:54:17.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Door Control.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Door Control.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\Door Control.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Door Control.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\Door Control.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-13T21:25:59.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EquipRemote.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\EquipRemote.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\EquipRemote.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\EquipRemote.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\EquipRemote.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T00:16:47.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RemoteButtonController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T22:56:46.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FirstPersonController.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\FirstPersonController\\FirstPersonController.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\FirstPersonController\\FirstPersonController.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\FirstPersonController\\FirstPersonController.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\FirstPersonController\\FirstPersonController.cs",
+              "ViewState": "AgIAAD8CAAAAAAAAAAAqwFgCAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T11:10:48.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Coin.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\Coin.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\Coin.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\Coin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T02:27:45.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RemoteButtonRaycast.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonRaycast.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonRaycast.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonRaycast.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\RemoteButtonRaycast.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAABQwBcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T22:59:05.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlaySwitchAnim.cs",
+              "DocumentMoniker": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\PlaySwitchAnim.cs",
+              "RelativeDocumentMoniker": "Assets\\ModularFirstPersonController\\DemoScene\\PlaySwitchAnim.cs",
+              "ToolTip": "C:\\Users\\Academics\\VRCoursework1Redo\\Assets\\ModularFirstPersonController\\DemoScene\\PlaySwitchAnim.cs",
+              "RelativeToolTip": "Assets\\ModularFirstPersonController\\DemoScene\\PlaySwitchAnim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-08T20:55:47.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
